@@ -1,0 +1,4 @@
+gnews-io-python
+python-dotenv
+argparse
+pandas
