@@ -81,7 +81,7 @@ def main():
     parser.add_argument(
         "-o",
         "--output_file",
-        default="../raw/articles.csv",
+        default="./data/raw/articles.csv",
         help="Output CSV file"
     )
 

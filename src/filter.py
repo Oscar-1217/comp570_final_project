@@ -1,6 +1,5 @@
 import pandas as pd
-import argparse
-
+import re
 def remove_duplicate(news):
     # Convert publication date to datetime
     news["published_at"] = pd.to_datetime(
@@ -49,33 +48,28 @@ def remove_duplicate(news):
 
     return unique_news
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("-i",
-                        "--input_file",
-                        default="../data/raw/raw_news.csv",
-                        help="Input raw CSV file")
-    parser.add_argument("-o",
-                        "--output_file",
-                        default="../data/raw/unique_news.csv",
-                        help="Output CSV file")
-    args = parser.parse_args()
-    raw_csv = args.input_file
 
-    news = pd.read_csv(raw_csv)
+def filter_news(news, credibility, factual_reporting):
+    # Keep articles with an MBFC factual score >= threshold
+    filtered = news[
+        news["Factual Reporting"].notna() &
+        (news["Factual Reporting"] == factual_reporting) & 
+        news["Credibility"].notna() & 
+        (news["Credibility"] == credibility)
+    ].copy()
 
-    unique_news = remove_duplicate(news)
-    unique_news.to_csv(
-        args.output_file,
-        index=False,
-        encoding="utf-8-sig"
-    )
+    return filtered
 
-    print(f"Original articles: {len(news)}")
-    print(f"Unique articles: {len(unique_news)}")
-    print(f"Duplicates removed: {len(news) - len(unique_news)}")
+def normalize_url(url):
+    url = str(url).strip().lower()
 
-    unique_source = unique_news["source_name"].unique()
-    print(unique_source)
-if __name__ == "__main__":
-    main()
+    # Remove protocol
+    url = re.sub(r"^https?://", "", url)
+
+    # Remove www prefix
+    url = re.sub(r"^www\.", "", url)
+
+    # Remove common trailing slashes
+    url = url.rstrip("/")
+
+    return url
