@@ -59,7 +59,7 @@ def main():
     final_news = proportional_sample(filtered_news, seed=seed, target_size=1000)
 
     # drop columns
-    final_news = final_news.drop(columns=["url", "lang", "source_url", "Factual Score", "source_name", "source_country"])
+    final_news = final_news.drop(columns=["content", "url", "lang", "source_url", "Factual Score", "source_name", "source_country"])
     
     # save csv
     final_news.to_csv(
