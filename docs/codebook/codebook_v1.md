@@ -309,7 +309,7 @@ Assign the dominant sentiment based on the emphasis of the title and description
 
 ## 5. Annotation Procedure
 
-1. Enter one topic ID (T1–T6) in the `topic` column and one sentiment label (Positive, Negative, or Neutral) in the `sentiment` column without modifying the original article data.
+1. Select one full topic name from the dropdown in the `topic` column and one sentiment label (Positive, Negative, or Neutral) in the `sentiment` column without modifying the original article data. T1–T6 are reference IDs used in this codebook; the spreadsheet stores the full topic names.
 2. Two annotators independently annotate the same random sample of at least 150 articles for both topic and sentiment using Codebook V1.
 3. Calculate Cohen's kappa separately for topic and sentiment before resolving disagreements.
 4. Revise the codebook if necessary, e.g., when repeated disagreements arise from unclear definitions or when agreement is low.
