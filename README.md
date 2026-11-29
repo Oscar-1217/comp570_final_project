@@ -43,3 +43,11 @@ run `python -m scripts.collect_articles -o <output_file>`
     - All data cells must be nonempty, and topic/sentiment must match the allowed labels.
     - CSV files are saved in `output/final_annotation_csv/` with the same filename stem.
     - Existing CSV files are not overwritten; use `-o` to choose another CSV path.
+
+## Double-Annotation Agreement
+- Export both completed double-annotation workbooks using `scripts/xlsx_to_csv.py`. The agreement script expects `output/final_annotation_csv/double_annotation_annotator_1.csv` and `double_annotation_annotator_2.csv`.
+- Run `python scripts/double_annotation_agreement.py` to pair annotations by article ID and calculate agreement. Both files must contain the same IDs, titles, and descriptions, with no duplicate IDs or empty required fields.
+- Results are written to `output/double_annotation_agreement/`:
+    - `merged_annotations.csv` contains both annotators' topic and sentiment labels for each article.
+    - `agreement_metrics.csv` contains percent agreement, Cohen's kappa, and nominal Krippendorff's alpha for topic and sentiment overall. It also reports one-vs-rest agreement for each topic and sentiment, and sentiment agreement within each topic where both annotators assigned that topic.
+- Alpha has a 95% percentile confidence interval based on 5,000 bootstrap resamples of paired articles (seed `0`). Undefined bootstrap estimates are excluded, and the number of valid resamples is reported. `NaN` means a statistic is undefined.
