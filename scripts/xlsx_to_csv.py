@@ -20,7 +20,14 @@ def xlsx_to_csv(input_file, output_file):
         raise ValueError(f"Output already exists: {output_file}")
 
     data = pd.read_excel(input_file, dtype=str, keep_default_na=False)
-    required = ["id", "title", "description", "topic", "sentiment"]
+    adjudication = any(column in data.columns for column in ("topic_final", "sentiment_final"))
+    label_columns = (
+        {"topic_1": TOPICS, "topic_2": TOPICS,
+         "sentiment_1": SENTIMENTS, "sentiment_2": SENTIMENTS,
+         "topic_final": TOPICS, "sentiment_final": SENTIMENTS}
+        if adjudication else {"topic": TOPICS, "sentiment": SENTIMENTS}
+    )
+    required = ["id", "title", "description", *label_columns]
     missing = [column for column in required if column not in data.columns]
     if missing:
         raise ValueError(f"Missing columns: {', '.join(missing)}")
@@ -33,7 +40,7 @@ def xlsx_to_csv(input_file, output_file):
             row = data.index[empty][0] + 2
             raise ValueError(f"Excel row {row}, column '{column}': cell is empty.")
 
-    for column, labels in {"topic": TOPICS, "sentiment": SENTIMENTS}.items():
+    for column, labels in label_columns.items():
         invalid = ~data[column].isin(labels)
         if invalid.any():
             index = data.index[invalid][0]

@@ -29,18 +29,21 @@ def add_annotation_dropdowns(sheet):
     choices = {
         "topic": TOPICS,
         "sentiment": SENTIMENTS,
+        "topic_final": TOPICS,
+        "sentiment_final": SENTIMENTS,
     }
     for header in sheet[1]:
         if header.value not in choices:
             continue
         labels = choices[header.value]
+        is_topic = header.value in ("topic", "topic_final")
         column = get_column_letter(header.column)
         for existing in list(sheet.data_validations.dataValidation):
             if f"{column}2" in existing.sqref:
                 sheet.data_validations.dataValidation.remove(existing)
         validation = DataValidation(
             type="list",
-            formula1="TopicChoices" if header.value == "topic" else '"' + ",".join(labels) + '"',
+            formula1="TopicChoices" if is_topic else '"' + ",".join(labels) + '"',
             allow_blank=True, showDropDown=False,
             showErrorMessage=True, errorStyle="stop",
             errorTitle="Invalid label",
