@@ -1,0 +1,19 @@
+﻿political_bias,topic,n,group_total,share,ci_low,ci_high
+Least Biased,"Domestic Politics, Governance & Leadership",48,234,0.2051,0.0492,0.2315
+Least Biased,"Economy, Development & Environment",31,234,0.1325,0.0222,0.1487
+Least Biased,Foreign Affairs & National Security,67,234,0.2863,0.2059,0.3889
+Least Biased,International Trade & Economic Relations,60,234,0.2564,0.2019,0.6119
+Least Biased,Other,2,234,0.0085,0.0000,0.0104
+Least Biased,Social Issues & Public Safety,26,234,0.1111,0.0204,0.1237
+Left-Center,"Domestic Politics, Governance & Leadership",129,571,0.2259,0.1579,0.2743
+Left-Center,"Economy, Development & Environment",73,571,0.1278,0.0872,0.1458
+Left-Center,Foreign Affairs & National Security,170,571,0.2977,0.2500,0.3509
+Left-Center,International Trade & Economic Relations,141,571,0.2469,0.2180,0.3230
+Left-Center,Other,7,571,0.0123,0.0046,0.0266
+Left-Center,Social Issues & Public Safety,51,571,0.0893,0.0525,0.1125
+Right-Center,"Domestic Politics, Governance & Leadership",67,194,0.3454,0.2250,0.4068
+Right-Center,"Economy, Development & Environment",30,194,0.1546,0.0755,0.2258
+Right-Center,Foreign Affairs & National Security,44,194,0.2268,0.1879,0.3333
+Right-Center,International Trade & Economic Relations,32,194,0.1649,0.1154,0.2895
+Right-Center,Other,8,194,0.0412,0.0000,0.0864
+Right-Center,Social Issues & Public Safety,13,194,0.0670,0.0217,0.0815

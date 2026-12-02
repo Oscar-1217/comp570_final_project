@@ -1,0 +1,13 @@
+﻿country,topic,n,group_total,share,ci_low,ci_high
+ca,"Domestic Politics, Governance & Leadership",221,832,0.2656,0.2150,0.3228
+ca,"Economy, Development & Environment",125,832,0.1502,0.1305,0.1699
+ca,Foreign Affairs & National Security,223,832,0.2680,0.2256,0.3023
+ca,International Trade & Economic Relations,168,832,0.2019,0.1734,0.2379
+ca,Other,14,832,0.0168,0.0058,0.0389
+ca,Social Issues & Public Safety,81,832,0.0974,0.0707,0.1168
+us,"Domestic Politics, Governance & Leadership",24,168,0.1429,0.1000,0.1899
+us,"Economy, Development & Environment",9,168,0.0536,0.0265,0.0787
+us,Foreign Affairs & National Security,58,168,0.3452,0.2643,0.4136
+us,International Trade & Economic Relations,65,168,0.3869,0.3125,0.4776
+us,Other,3,168,0.0179,0.0000,0.0400
+us,Social Issues & Public Safety,9,168,0.0536,0.0265,0.0777

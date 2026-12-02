@@ -51,3 +51,22 @@ run `python -m scripts.collect_articles -o <output_file>`
     - `merged_annotations.csv` contains both annotators' topic and sentiment labels for each article.
     - `agreement_metrics.csv` contains percent agreement, Cohen's kappa, and nominal Krippendorff's alpha for topic and sentiment overall. It also reports one-vs-rest agreement for each topic and sentiment, and sentiment agreement within each topic where both annotators assigned that topic.
 - Alpha has a 95% percentile confidence interval based on 5,000 bootstrap resamples of paired articles (seed `0`). Undefined bootstrap estimates are excluded, and the number of valid resamples is reported. `NaN` means a statistic is undefined.
+
+## Final Annotations
+- Run `python scripts/finalize_annotations.py` to combine open coding, double annotation, and single annotation.
+    - Agreed double-annotation labels are kept; disagreements are replaced by `topic_final` and `sentiment_final` from `disagreements_adjudicated.csv`, matched by `id`.
+    - Output: `output/final_annotation_csv/final_annotations.csv` with 1,000 articles and columns `id`, `title`, `description`, `topic`, `sentiment`.
+
+## Comparative Analysis
+- Run `python scripts/comparative_analysis.py` after `finalize_annotations.py` to compare topic and sentiment distributions across outlets and over time.
+- Joins `final_annotations.csv` to `data/final_news.csv` by `id` and compares four groupings:
+    - **Outlet:** outlets with at least 30 articles; most outlets have only a few articles.
+    - **Country:** `search_country` (`ca` or `us`).
+    - **Political bias:** MBFC political bias groups with at least 30 articles.
+    - **Month:** publication month.
+- For each grouping, `topic_by_<grouping>.csv` and `sentiment_by_<grouping>.csv` give counts and shares per group with 95% CIs from 5,000 bootstrap resamples. Whole outlets are resampled for country and political bias, because articles from the same outlet are related; single articles otherwise.
+- A chi-square permutation test (5,000 permutations, seed `570`) checks whether the topic or sentiment mix differs across groups:
+    - Outlet: shuffled within month, so the month is held constant.
+    - Month: shuffled within outlet, so the outlet is held constant.
+    - Country and political bias: each outlet belongs to one group, so whole outlets are shuffled between groups.
+- Results are printed and saved to `output/comparative_analysis/`, with all tests in `permutation_tests.csv`. Use `--output DIR` to choose another folder.

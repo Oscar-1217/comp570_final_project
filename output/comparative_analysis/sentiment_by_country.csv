@@ -1,0 +1,7 @@
+﻿country,sentiment,n,group_total,share,ci_low,ci_high
+ca,Negative,126,832,0.1514,0.1017,0.2222
+ca,Neutral,646,832,0.7764,0.6715,0.8397
+ca,Positive,60,832,0.0721,0.0476,0.1142
+us,Negative,7,168,0.0417,0.0143,0.0833
+us,Neutral,147,168,0.8750,0.8308,0.9145
+us,Positive,14,168,0.0833,0.0469,0.1135
