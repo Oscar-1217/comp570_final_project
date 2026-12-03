@@ -1,0 +1,61 @@
+﻿topic,rank,word,tfidf_score
+"Domestic Politics, Governance & Leadership",1,carney,0.606570
+"Domestic Politics, Governance & Leadership",2,mark,0.425504
+"Domestic Politics, Governance & Leadership",3,minister,0.328936
+"Domestic Politics, Governance & Leadership",4,prime,0.321391
+"Domestic Politics, Governance & Leadership",5,canada,0.153906
+"Domestic Politics, Governance & Leadership",6,alberta,0.118420
+"Domestic Politics, Governance & Leadership",7,referendum,0.105919
+"Domestic Politics, Governance & Leadership",8,government,0.099264
+"Domestic Politics, Governance & Leadership",9,says,0.093551
+"Domestic Politics, Governance & Leadership",10,byelections,0.086408
+"Economy, Development & Environment",1,carney,0.570799
+"Economy, Development & Environment",2,mark,0.395790
+"Economy, Development & Environment",3,prime,0.288092
+"Economy, Development & Environment",4,minister,0.288092
+"Economy, Development & Environment",5,pipeline,0.184029
+"Economy, Development & Environment",6,canada,0.172317
+"Economy, Development & Environment",7,government,0.164697
+"Economy, Development & Environment",8,ottawa,0.102313
+"Economy, Development & Environment",9,smith,0.099475
+"Economy, Development & Environment",10,says,0.086158
+Foreign Affairs & National Security,1,carney,0.580472
+Foreign Affairs & National Security,2,mark,0.380100
+Foreign Affairs & National Security,3,minister,0.343669
+Foreign Affairs & National Security,4,prime,0.321810
+Foreign Affairs & National Security,5,canada,0.268377
+Foreign Affairs & National Security,6,says,0.122652
+Foreign Affairs & National Security,7,trump,0.114151
+Foreign Affairs & National Security,8,canadian,0.109294
+Foreign Affairs & National Security,9,european,0.094698
+Foreign Affairs & National Security,10,president,0.086221
+International Trade & Economic Relations,1,carney,0.511505
+International Trade & Economic Relations,2,mark,0.334446
+International Trade & Economic Relations,3,canada,0.322642
+International Trade & Economic Relations,4,trade,0.305773
+International Trade & Economic Relations,5,minister,0.295099
+International Trade & Economic Relations,6,prime,0.284607
+International Trade & Economic Relations,7,trump,0.191487
+International Trade & Economic Relations,8,deal,0.143734
+International Trade & Economic Relations,9,says,0.133778
+International Trade & Economic Relations,10,canadian,0.123286
+Other,1,carney,0.417453
+Other,2,mark,0.326703
+Other,3,prime,0.217802
+Other,4,minister,0.217802
+Other,5,letters,0.209480
+Other,6,editor,0.209480
+Other,7,lake,0.167644
+Other,8,canada,0.145201
+Other,9,today,0.127051
+Other,10,cup,0.125688
+Social Issues & Public Safety,1,carney,0.528128
+Social Issues & Public Safety,2,mark,0.367868
+Social Issues & Public Safety,3,minister,0.331446
+Social Issues & Public Safety,4,prime,0.331446
+Social Issues & Public Safety,5,says,0.152975
+Social Issues & Public Safety,6,shooting,0.139488
+Social Issues & Public Safety,7,canada,0.138406
+Social Issues & Public Safety,8,inuit,0.131282
+Social Issues & Public Safety,9,ottawa,0.131121
+Social Issues & Public Safety,10,nations,0.130315

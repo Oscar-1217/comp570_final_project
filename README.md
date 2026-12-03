@@ -70,3 +70,59 @@ run `python -m scripts.collect_articles -o <output_file>`
     - Month: shuffled within outlet, so the outlet is held constant.
     - Country and political bias: each outlet belongs to one group, so whole outlets are shuffled between groups.
 - Results are printed and saved to `output/comparative_analysis/`, with all tests in `permutation_tests.csv`. Use `--output DIR` to choose another folder.
+
+## Zero-Shot Sentiment Classifier
+
+Run a zero-shot Gemini classifier on **all 1,000 human-annotated articles**:
+
+```sh
+python3 -m pip install -r requirements.txt
+# Set GEMINI_API_KEY in your environment or this project's .env file.
+python3 scripts/llm_evaluation.py --dry-run
+python3 scripts/llm_evaluation.py
+```
+
+The default model is `gemini-2.5-flash-lite`, following the restaurant-review
+project. Use `--model MODEL` to select another compatible Gemini model.
+The implementation uses Google's [OpenAI-compatible API](https://ai.google.dev/gemini-api/docs/openai)
+with a structured JSON sentiment response and temperature 0. Model outputs can
+still vary between runs.
+
+The prompt follows the sentiment definitions and rules in Codebook v2, with
+**no labeled examples**. Each request contains only the title and description;
+human labels, topics, outlet information, and article IDs are not sent to the
+model. Human labels are joined afterward for evaluation. There is no training
+or train/test split. This is a **full-dataset zero-shot evaluation**.
+
+Results go to `output/llm_evaluation/`:
+
+- `llm_prompt.txt` and `run.json`: exact prompt, requested model, settings, and
+  a copy of the input data for checking resumed runs. A changed dataset, prompt, or model requires a new
+  `--output` directory to avoid mixing runs.
+- `llm_raw_answers.csv`: predictions, raw JSON responses, and returned model
+  versions, saved after every valid response. Rerunning resumes completed work.
+- `llm_metrics.json`: accuracy, macro-F1, weighted-F1, and an always-Neutral
+  baseline (79.3% accuracy on the current full dataset).
+- `llm_per_class_metrics.csv`: Positive, Negative, and Neutral precision, recall,
+  F1, human support, and predicted counts. Undefined ratios are reported as 0.
+- `llm_confusion_matrix.csv`: counts with human labels as rows and model labels
+  as columns, including all three classes even if one is never predicted.
+- `llm_annotations.csv`: articles, human labels, predictions, and correctness.
+- `llm_error_breakdown.csv`: accuracy and sample size by human topic and
+  annotation source.
+- `llm_errors_for_review.csv`: misclassified articles with blank `error_category`
+  and `analysis_notes` fields for manual review. Existing review notes are
+  preserved when evaluation is repeated.
+
+## Topic Characterization with TF-IDF
+
+Run `python3 scripts/topic_characterization.py` to get the top 10 TF-IDF words
+per topic using titles and descriptions from `output/gold_standard.csv`.
+Results are saved to `output/topic_characterization/topic_tfidf.csv`.
+
+## Topic Characterization with Claude Opus 5.5
+
+We used Claude Opus 5.5 under medium effort with this [prompt](output/llm_topic_characterization/prompt.txt),
+`gold_standard.csv`, and `codebook_v2.md` to produce representative summaries for
+each topic. The prompt and summaries are kept in
+`output/llm_topic_characterization/`.
