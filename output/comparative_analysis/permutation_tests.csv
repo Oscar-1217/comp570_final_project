@@ -1,0 +1,9 @@
+﻿test,chi_square,permutations,p_value
+"topic mix across outlet, shuffled within month",81.7538,5000,0.0002
+"topic mix across country, whole outlets shuffled",44.8252,5000,0.0006
+"topic mix across political_bias, whole outlets shuffled",29.3795,5000,0.1450
+"topic mix across month, shuffled within outlet",257.5829,5000,0.0002
+"sentiment mix across outlet, shuffled within month",83.6487,5000,0.0002
+"sentiment mix across country, whole outlets shuffled",14.6145,5000,0.1816
+"sentiment mix across political_bias, whole outlets shuffled",60.0301,5000,0.0044
+"sentiment mix across month, shuffled within outlet",46.8065,5000,0.0012
