@@ -16,7 +16,13 @@ def characterize_topics(articles):
 
     # Treat all articles in each topic as one document.
     documents = articles.groupby("topic")["text"].apply(" ".join)
-    vectorizer = TfidfVectorizer(stop_words="english", token_pattern=r"\b[a-zA-Z]{2,}\b")
+    vectorizer = TfidfVectorizer(
+        stop_words="english",
+        token_pattern=r"\b[a-zA-Z]{2,}\b",
+        # With six topics, exclude terms present in all six topic documents.
+        max_df=0.99,
+        sublinear_tf=True,
+    )
     scores = vectorizer.fit_transform(documents).toarray()
     words = vectorizer.get_feature_names_out()
 
@@ -38,7 +44,7 @@ def characterize_topics(articles):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path,
-                        default=PROJECT_ROOT / "output/topic_characterization/topic_tfidf.csv")
+                        default=PROJECT_ROOT / "output/topic_characterization/topic_tfidf_cleaned.csv")
     args = parser.parse_args()
 
     articles = pd.read_csv(

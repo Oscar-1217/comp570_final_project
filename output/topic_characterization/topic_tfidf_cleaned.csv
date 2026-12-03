@@ -1,0 +1,61 @@
+﻿topic,rank,word,tfidf_score
+"Domestic Politics, Governance & Leadership",1,floor,0.073944
+"Domestic Politics, Governance & Leadership",2,referendum,0.070375
+"Domestic Politics, Governance & Leadership",3,albertans,0.068620
+"Domestic Politics, Governance & Leadership",4,byelections,0.067285
+"Domestic Politics, Governance & Leadership",5,senate,0.064490
+"Domestic Politics, Governance & Leadership",6,idlout,0.061116
+"Domestic Politics, Governance & Leadership",7,caucus,0.061116
+"Domestic Politics, Governance & Leadership",8,separation,0.060635
+"Domestic Politics, Governance & Leadership",9,brexit,0.059167
+"Domestic Politics, Governance & Leadership",10,unity,0.057249
+"Economy, Development & Environment",1,pipeline,0.096138
+"Economy, Development & Environment",2,electricity,0.083973
+"Economy, Development & Environment",3,smith,0.083311
+"Economy, Development & Environment",4,emissions,0.081294
+"Economy, Development & Environment",5,vehicle,0.081294
+"Economy, Development & Environment",6,climate,0.081294
+"Economy, Development & Environment",7,rebates,0.074904
+"Economy, Development & Environment",8,tax,0.072660
+"Economy, Development & Environment",9,danielle,0.072660
+"Economy, Development & Environment",10,recession,0.070984
+Foreign Affairs & National Security,1,ukraine,0.064268
+Foreign Affairs & National Security,2,military,0.063048
+Foreign Affairs & National Security,3,armenia,0.062225
+Foreign Affairs & National Security,4,ceasefire,0.059589
+Foreign Affairs & National Security,5,european,0.058149
+Foreign Affairs & National Security,6,russia,0.057986
+Foreign Affairs & National Security,7,ties,0.057986
+Foreign Affairs & National Security,8,allies,0.057986
+Foreign Affairs & National Security,9,peace,0.056711
+Foreign Affairs & National Security,10,diplomatic,0.056472
+International Trade & Economic Relations,1,goods,0.076107
+International Trade & Economic Relations,2,ties,0.068212
+International Trade & Economic Relations,3,trade,0.061558
+International Trade & Economic Relations,4,deal,0.061095
+International Trade & Economic Relations,5,bridge,0.057916
+International Trade & Economic Relations,6,minute,0.056111
+International Trade & Economic Relations,7,gordie,0.055681
+International Trade & Economic Relations,8,howe,0.054430
+International Trade & Economic Relations,9,talks,0.053801
+International Trade & Economic Relations,10,canola,0.053175
+Other,1,lake,0.148499
+Other,2,fifa,0.145642
+Other,3,google,0.145642
+Other,4,infantino,0.145642
+Other,5,leafs,0.145642
+Other,6,maps,0.117503
+Other,7,gianni,0.117503
+Other,8,maple,0.117503
+Other,9,haaland,0.117503
+Other,10,users,0.117503
+Social Issues & Public Safety,1,shooting,0.109264
+Social Issues & Public Safety,2,inuit,0.107536
+Social Issues & Public Safety,3,english,0.094139
+Social Issues & Public Safety,4,tumbler,0.091136
+Social Issues & Public Safety,5,jewish,0.091136
+Social Issues & Public Safety,6,ridge,0.091136
+Social Issues & Public Safety,7,afn,0.087778
+Social Issues & Public Safety,8,crash,0.083972
+Social Issues & Public Safety,9,air,0.081457
+Social Issues & Public Safety,10,mass,0.079578
