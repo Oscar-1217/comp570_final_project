@@ -1,0 +1,10 @@
+﻿group,value,n,accuracy
+topic,"Domestic Politics, Governance & Leadership",245,0.8081632653061225
+topic,"Economy, Development & Environment",134,0.835820895522388
+topic,Foreign Affairs & National Security,281,0.8612099644128114
+topic,International Trade & Economic Relations,233,0.8626609442060086
+topic,Other,17,1.0
+topic,Social Issues & Public Safety,90,0.8777777777777778
+annotation_source,double_annotation,150,0.88
+annotation_source,open_coding,200,0.87
+annotation_source,single_annotation,650,0.8353846153846154

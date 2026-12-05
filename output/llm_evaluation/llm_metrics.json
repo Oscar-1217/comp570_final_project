@@ -1,0 +1,14 @@
+{
+  "n": 1000,
+  "accuracy": 0.849,
+  "macro_f1": 0.7057763376964677,
+  "weighted_f1": 0.8467792658704629,
+  "always_neutral_baseline": {
+    "n": 1000,
+    "accuracy": 0.793,
+    "macro_f1": 0.2948503439300985,
+    "weighted_f1": 0.7014489682097044
+  },
+  "evaluation": "full_dataset_zero_shot_not_held_out",
+  "zero_division": 0
+}

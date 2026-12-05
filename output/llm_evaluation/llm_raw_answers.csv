@@ -1,0 +1,2663 @@
+﻿id,prediction,model_version,raw_response
+f2d1c92e1811ae15c39168d20c306f24,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+90973abaf90b1f9a5af1d03f9ff6de00,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f2af7cc0f1dd37b54000ff48a508af75,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1452d8596da67d85d4c488d94fd66596,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4641610a57d9cb63229a4dea06748314,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+12811ec40fa3453f7bc1c8d939d73b02,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e0df1421c64ee24eab12d08bad98e3ab,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c9c60a71474a15635fa596d39e3efeee,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+216423f9abdc11c0e7458538fb3fcd4e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b4c3ac7edb69db165b426b2f6ff3ab18,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+f2334facbbe8a9b95d1d8c3fcfae035b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d1a1844d9e74ea5ef838cd4b0a709803,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d9f450ad80fcc832b90a741f5ae229ae,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+f16b104ecbd7063f2f650120e356755b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+78f100ec489ce0293ee5bc1a7d0ec355,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8a2fc217f25ce847b5b3f91dc54e4b99,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+86b7183bc498c9d48bdeeb279dbd9755,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4378dc1d1a4a820d281f16beb4928c32,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+8e78719b01db1db84fc30c4b569903dc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9eaba38009a6650fd44ee44d3c2d7d9c,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+64c2298528d4b1854851eda1c780cce2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bbd586454841f39acd416c120e79c3de,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+68833a6610cffba619b4d31b9463e00a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e19e114e215a4d9e5bfb12c21480e472,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5b968073f596244e49a081e2e62d2037,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+da247b5cb4896c5d75057714b8a41bed,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b13fd26961c91a73b8b01a78eb2ff90b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2892dcdd8f773916c25b603620351604,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+465b93c46a3dd74d811544a0827eb2b3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1898d694d9c4950623112fa2b4921a15,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6c695a05490e1e56cf2fb97a78e0b4ba,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+70ebb3d0873ec6bfa4baf9985259827f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0d339b7029ff927092421df31a10a156,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9f1e0e2a523012640d14ff51295bb761,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+69f60d6d9c29ce52f84399f33cf6bd48,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+484aeb8c26088a327bd7d48190aaca34,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0a0965158346911fc9f16953eef2c89c,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+fc0720a5eb0964c8f919c9fc4d4400e2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2738e1d0d6f186c10cfcb450b73e4c12,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+096b8eb2122225b7c42dc6e626be81c4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+99315488ebda9ac3549111504cd90727,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e664ab700d8f3091c22037ef4b6e1ca5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7d88bf122816316bd8e7d6a9ed917f9f,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+b2087d72c733c2d1e1ff5fbfec6afa73,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a1207c70af2aa44a423475e11c8112a2,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+bfe81dff95ae5e93761cb65cada7ade4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f1fe81bfbb48321c109b088c78c3bfe2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2f8ae59147284df5d7d99d31778870c2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+93166a2f40c7f7159ae4405645ed7ce3,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5b95620b8afa54d9760e3daa24821836,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+915edb5e34a651301fb28aaa59b4b4fc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c15487f4e94714be24d7d4a0bca7ea11,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c933c2eb3007389caf4a75962bf08133,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e3cb62702c43104dd8e61eaa41c5f6bd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+146bb00be477ec81fbb2409dc80d4da7,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2dade60ec2b4abe97219c1c633979d27,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+826442e2a8bd768afc97a5646fc96c68,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3b9242be844162d414603b569c07d034,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e2d28708da4f0bed0f67d88c22975fb1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d656711cf5df5f023c9976630e345919,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5a598b7c383137c035ca474b01088c66,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e691be84a953cb22decc1a3c5024ab6c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+26697369b147324b6a8d4d6c818f9e8a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5d2cab06fad2e28a17bd7749e9ffff29,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+1f5a7a7b5d1c626393926aac66f38a88,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8496f1142a1488553820f7324d1ec275,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2704967f61e9219089f98cfbfc968c1f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a6d5330b0e7df7a66c1e6faec237d816,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6f6aa8193275d6842c3cd11c89f5fe03,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4fbcdda5587b820a910e24d0bbf86c12,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+2082511d18506ce59d0d24ef27bb8974,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+4903aa0cafa6109ca5da7d4cc2413f8a,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+9eb67bb9a7a170355b909b72ab3ae6d9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fce353789054ae67e1c48e9567f979bf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+52a09137d378ad1f8bfff1e506a08a94,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+29144151f33996dec3aa8502c67cf476,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b6d1e1e8c777ff9d8d5e20358fe43038,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+748f9cd13bee3487a05c45c7b282463d,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+00c63caee65dfa1466fc07ed72a0e0fb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b9489b141119e6591c991d6759cbb164,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+700d9c16604e9266fca2d74cc9c02bea,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fbefa5004651d0355540366a178fadfb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0384f0dd86f175e5e88e00d3c08823d6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1b96423a4398eb171e2d5d9aec250240,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7951dd8018c4a31a59f3bed09c68df95,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+77c16266934d1f8671b9d0fd40f2a73d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0a69e4af32b6ad56b06c523fca0c6de2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d411f416787e59abe0368412a049c7fa,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+255cc6da3ae39b482c0741a24721411d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cd212fdd2bde1a93be3d1d4c5160e214,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+6daab1be96e7840ec4fc51cfe6aeb661,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b969ae997d14d877af0fb91e0ea3a710,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bbf56731dcc175e0c296d886c0104106,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ad409ac1cab5faf50448e7f44705a3ff,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ab36e9ccc4b37e4cf123493a359b0883,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d873ef9a4a42bbac4df7019635d242b2,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+bd362cdb667c5ab8fd06a6decee1f992,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+3c297ab39ec3e959a969e6ce3c2c2cdf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7c8a6df80d32bd1cb4e82f5dea468836,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+218cccb9e89ec9926663290f04d4ada8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+aa9ce5c0ba263e4bfcf5a6ce04063baf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+58c6549f149d62e3e48932af980d492c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7dbbb34b3dd6e26b242efd0cc13ffb57,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+aa4fe1ea733e1542ad2a4ada1cd91b2c,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+84c946702fb3edaaadf947adb8545e9b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9e44f69322413942b5f03dd9aa795ea8,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+cb90db33799d9123973e416c94a3d9a9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+05f22870582d9f05ac2be711bcf17167,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+527ddfb1a105c96c45c25ec8c9715f8f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ca54c7af17a2da129099c0b2a80f3d02,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+ffbe3e37a84dcf0339970dd6f60b6e9e,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+0e0f5babffcc43efff933cd939238e1d,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+fe6f54f9d0935e51a37bec3e11aff155,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+29b335fee1609a40759207de42331939,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+74ee4994c5765c12437a34b096ecaef9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d0c08ddf11412ebc5eecc7f1d9281bf2,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+2ac3135a24a52111986db97dab12e781,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2fb76d85126e6cdbdb1cddf02b3cfc49,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d4a956bb1437ba13803563ff0b992be8,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2c67fc242c70746b3c17d92bca810717,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9570660fd5f1069a79facdc19b94ed22,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+37e7bf2c2a6757fbbaab416e10f85dfb,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+03f13b5bba83184f7d682425f68f9481,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+cd2783f63352b53cb0b47a9c311b0910,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0dac414c5c3cd3a6d9f4dcdac4157a73,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+30bfbede630167ccedfcf724e188986f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+72229cd744b590b29e1c58babe8b38ea,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+3e56b1e96f8572199514b55211f20e3c,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+e2964d0066823dbee0e2879dba5398c5,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ac82305b77424359eb3fb8888b04b281,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+82ace98c6238c6dc26bafb7c7bfb6b25,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d1919453f3bad0462e20ed12be169928,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+323c4487a97295b281cc203c5da9c75f,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+067a75dfbd98da1566295d3f20615513,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+7f2d7c12db41bc4525c2617add50e267,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e962709cc45edecaca9f6d7650712dc0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+21d02dcb50f7aaf3c9cf17d949acb379,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+46a1cf543d09cf2654a9bed4672802b2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f1461e4b42275b959ea8f53f71dcef48,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cbcd95f604612882f28f877cb4ea04c6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+79f4b3a8bdb8b922d6d7ae3335a2ae88,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+c56df3a512f02e84fad7df4324313cc5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bf27c572d5b032fd7e029ed0d8e724cc,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+725f5ae1b11333b47b72fa45ff92200c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d0b0f9c0b36eaea15f5e40e99d58de01,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+f52ac5125f49e31f30c71f346eae8d10,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ecf636a3de47247fbc05a24a73bcbc75,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ff9306c7fb68a9a8cb0f00c45654ed7b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1ec35a2ab2c9811c344de594dafd7f6a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f87679d03863158bb6048b57085c4efb,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+57da17548d504427b82288d5445864c3,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+85368b76b64edc19edcf0e8a224a490c,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0b23f4ed2a0c81ee90d5245927237c4f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c5aea5bbc12f9443280014b3c7d917e3,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+368183211e9cd5fbd536b20f6c595e1b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+388adf3d3a1d1e8d61785d47f5ed88f6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0e8014da94fee6e0518be106e118ce8c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1e7015a5b2d64300e359071afdc58b17,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1e550d066a8aae5c8813aa965c32f9ab,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+41811bf45a179b4e44a642d4179b6ea2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+dd414fd6b8f7e36645e2f85eb41f6642,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f00be927e307242df9154c053f1efb37,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6e1ff123ecf8c71fa2caab73079691c6,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+b5ec14bb0f999a401e0c51a5226c0c46,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+78b495dd316aa90e1380b97587bd09c7,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+95724e592c044fd5f9e89bcb7c21151c,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+f76fe5263c3181f4be6bf14c9b0f04ba,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+285e74277c82600eb3127bbc782485cf,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+8638f5eeea1d0f92ba7be66b20fca032,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3dd25f66559f8228109bc257ab8070e2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c64729c0d389860cf4048d1272cfd2f1,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+70e3a46f839911e69d81ef823e47ee57,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4ba39049b8ec1bc711f7888bd06b2b7a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ecd8b59149509cea20083a05f722124f,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+769e48ed9e864b7ce4d5f9359a8ff7bc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1abf9c7971f8194086b8b1a4f58f9396,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+27c06d65259ddc1053b947529c6217bb,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+2e7fa1a9253e1ac9a820835d93a3c585,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d27b9c0cdaa6b18a350761c3a219ff5d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+aef58d81093331ee1752e139a638d95f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3f5d09d449c29b1a04aa58ef1c7a4d37,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4e5f475d8d0dafe0094cf957ca28d904,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+354d5d6d6d765623faea53bd935c2857,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4446444f6dc95614f7cc0ef64602f86c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e150067758dd86f447d211511af29e70,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8ae2921ff9f82d25bf546104d615e9b5,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+bdc65c9fc32342760f532d73af184cb3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5cb3b7a73283e263146511d82707f113,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7497929f5e77e8a371faec2118e7dc16,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2bb995baad5f1f8489a3630711c01271,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+031b2e8f6dd1b65e60d47b7db8dbf364,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8cdefdfcc86560cf322d756e69fc4d50,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+047be5e3dcb71dad33561f9b96128444,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+87e2b12856cd545d5c7955f39e0737c8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0aedbe3f7e20b9f7ad70b5f09fc49720,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+68ef5a3e396dd08819cf518bf375da46,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+161afe043ebc2ae6f7ba818a18faadd5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7103413bac96e9471e6c75dc0300f983,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a90394489a23c4e1249822b214f5af12,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b32c21b418e03815cba4d28928be46ee,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a7ed88bba97c920fd212c129ee88adeb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+89653e531eddf4452ecf21ea042d6bcf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+174faea4e3a96ff8d9c971bf4444ec21,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+04ef2f0251c21f27576ad78ad60a08c2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+646efd94ea5c4b2bcb1b6712446f048f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0d14fde3c87d40ecea342b7efbab1681,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cd7f3e0c542f4290cd2175ef8b2fa3da,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fe448bd04143fa69733212618112c1c0,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+328227dc55ee4cea8318100a1b117320,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ec74b9e98ec0b5f73172a030f5318284,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2b0da48c02e37449898a3eb83ff13fdb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+37e2b2cb0e092db36b59e51a662ed898,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8e6af3eb5f26240768dd6039830ed879,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1d25ce28b77ffb55a2e344427168bf3a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6d893a0967a3d3d97526bc484551a456,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+bf5c5c6bdda675505b31a76d534daf76,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+16b7a96a0d8a2aed8ac7d07885d3297c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+19ece0d1d8abb55c90f83f2a23d7ff4e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+816cdea8f7210b48645631ba0c2e14e8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fbc50aa427b782ae9a290fe07829fa40,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+32c26a7c8756b73a2318b03e86a8d017,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b5acd6ecf51f3129663529cf2fa1b048,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+d8b593e84c24f6f1a8507b4dc32b569c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ea29e1e2998418db11f2400137cd5a36,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7449f6be3723ef0bc28bb58623c22b48,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ff6fea1b10230d6a2827caecbbc58a5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+01afd18e7ce644bebd2c1d65b6ee99d9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ff55e4ed3ab124e091609493130dcb74,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+67824d444d05ebce7010f9e12f389d05,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+afc41624fe9e137a99b80bf96d164d1d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f8039bd963d210fa01c8108f6a6b7f89,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4768357b0d58d1fc49fa0b269a08f976,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+58e09e596beaf4b2ad5c00cc00ed7e14,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+9f18c545b43024b240a5a4b1f87a98f4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+12a1e4027b930388b14cd740f8a61123,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+e67f63e5df065a6faf838c3955b436ad,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b2786b10039e30099811e08aaa973f50,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c17008b570b76aa6c1e58d30d4c56c2f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+033ce172ef41aa6da079a5064a8e6fc2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5503a906bdb489a97d8932f19e34c15e,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a9f588ffd7dd12df59df6c83349a49c9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+94f3d62dd413f3f521c3afdac635daa4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e2bf34ec17c0b6e84ecc10c7d39c20bf,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+fc910e1c2abda4ea7dc3e2ca5d0e4c8b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+45091f246b90c39e22353e19196f8dda,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+21b94beff7c99ac1fec8928e11f35bf0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+88e9da8f08560628b91507323816d1f3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d0a40660b7e75e199086f07d442468e3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+86a3e33ebc4f4a5ea34923a8509d403f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9eb04c8c94e93cfd19356eee7c34b53e,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+92e96a341674ee235c10c05ec40ded2a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c4ae105a9191e51034b9b080400ae9bd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+364a573158876d54b9f0f5b8e265b279,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ab70457cedf1dde1f53e9716895d1b56,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2447c18733f75bf60d876ecf5bc61855,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+33c22a606f81cb45bc09c7d314ccbde6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d281ab5cb5310b57b4fcdd5f66c45934,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+424d239619dfa918176ed85c96234d8b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+77ee3e77faaf8ac2aa29d9ef600012af,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5ae849bbce6a88a1862b3e67ddc823b9,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+7c5bbbd0dc16835ea78b16552b7b65fc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a35fa456d6acd47d0b75fa432e3789e1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1c8ef3b0ef05c5b8386674806cabd7e1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a0dfffb6a0f3697b55cabb701e5c5e70,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+da99a99c389cb99f9374d6e96c29d81b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ae390953db0ffa9c8a44812c08ea3384,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+dc8b346d5f93113acf1bfbb744c5da56,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+bb360c549cbd0b3ff6e8f5d61e44ee05,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c3f90bbe717f4d4a6be8bed67979f8a1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0155f9205542488b09a4ef74fed82d29,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eabf8cc0159e5291fc97acb6be479f15,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5fa983848427381f444c6910171184e7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+52ffb5ce59cd9657b144ca77da716bc9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2ae2386021dec3a5620bb94636d88df6,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+d10e249f3eb37cde55fbef1425f1d928,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bda3ff30adbc7babcac8a6d54939c7f8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ce36bb6ea809c647eb5dea4c918929a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+aab587e54fffce78b618ed4311e4d420,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bfd49c58f8eb6aa5cf1de1af9008f880,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+581bf0479bc7d9f9477464118bbbe638,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7ce81124bb8497576c4117e081913e46,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fd29c580d4881bae9cbd4e17cf0c37b2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8247988850ab6a0191eff64f49af0709,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+245886f825f222e0d810c6c6b92b6374,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eb49f577dfb4a34547e1d894b3111607,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+532e445eaa1fc7c224ad839ed9fa89f3,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+d6f17a5fc580f6d2114a41ef405c5a40,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b1b91015f3ddc8e2d62ecd423a072ad1,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5e6610e0ec02298e968b9f924ce2ca0d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7cce19543b84a046302240b06a5dad00,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+da0557d6f16b8ceed149bc4149695f06,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3ad49cbb0c97fb72d9e5e50f97ca95c2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c0f8fdf3cfc1043571d0bbc4f8b0ce1c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2d7744d3f2bdc13d6799878ab3b9e81e,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+181496f05f0e33ec3b8370be57563394,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5eb9b67821f89a3e0a90ffd4f36a6ae4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c6891e88fd8e2c0ed3514260e9e93802,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+721782ad6b2c1a19610ffc6f2f8299cd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ba141f18fe119dc3aff1e782af8349e4,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+69edd0b28be4d54756bcc3cb2b9c2a94,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9944034335ae222675e51f7281ff87a6,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+16d49662f75a8a2917c113fdca6cd2f4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8ec1c7f3e282524087362cf7b84ee4f5,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+907db2825cf099a60a9c3aa50bfb4c1a,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+f13fb7efe5371ab401f785f6ff0bcdb8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+90ba3cc369e245f453998ef2343afc10,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a380b4665cc74a1f0e8f0d0b54708521,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+803bdd11945257d6594fc8368e238fdc,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+40657987217719602c952ddcdc3d5d88,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bfa5cf3e95d1d2f91ad12403768d4cae,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8e6f6d2f010414aab8bf0b7431488570,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+93211f0edb6076526d39033f342ff8fd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8232524c1ea502d946241eca27b4af9a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e28be81a3fefd7a0e5debb3659609185,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+71427725470691a6c0ee69ec6d8b0b8c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+79914edb2d33227d04c63c055fa6fc57,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+515f9c80e527cff7fe1f604de8b4ec99,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fb9cc7156ce513afa7dddc2113b10d1e,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+bfbdd388db6357919109e7af215f7169,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+26b198d85030650869c5353edb678cc6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6cb0d2fe6383a51cb7016d1d3c6dc31d,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+24790bdd66996b965d7dd5684bcf64c3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f574ed36a02d7a740edd6f932155339e,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+182285610afc189329de69519388500a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1e87dcb2ef406e0b557c99166bc7f075,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9316be202585bf8733d461c18ec66192,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9f8d3cb48bacea0897484b06c54a4d51,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c74a0b48a2487b1c946615ca98e8d822,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+f9669a55f5ebe7e5e8ad060e5643ffee,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+56e4bd42fad82c1a9c4bc8fb6fcd7cf5,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+4b5d4883d956ac5c12cc2d300632f33e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e5dbc161393c47861f833024f46f9f5c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c0e6d42052d33cc03d06ab6b917497c5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+08a68d0bba474ef4d9d4ec63093695ce,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+35f283036f1a2aa25e93cdac045116aa,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1460ec2fb1497c68a4221324fced619d,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+a79174baa0c7c0d8bde01f494ee766e9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a10aa4617ceb8cec9f9e3488aaf407ae,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7a3720a583e25a9ce25f958b5ab305f9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+69f78ebb8a1bdea87010650e4c3cfdc0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7688e7217d60a13ea4bd4cb657283f3c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d19d8bc1897ac40239ad1dfb5462dd49,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3b446bb869f193f8a009c1c917b537ae,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b5a3d6e049834fe95e33828f77d141b0,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+8610519a015f10862005bbddcec6bc6b,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+90536ef0196c895e57e3d98fd2a20508,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+0de601e31062e9fedf749c64d17da569,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+992d31e7b8dac14b4c13233786469755,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+ff8461c93bafd94180c482e3b0ec850d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+39b6c7749b3d90c9eaf5be19a0548006,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+62cc827bf4f82b75bbb8f0e9da7e2450,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+859c5776edcd242a2efff0caab286d7c,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+f6cf294f09702c1b53da02fddd0a4107,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0627ca0a24acf51a97b37d42a1da48dc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5e4c189009a260b058e708faddf896b4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ab44667fbc4e03731510caf313449df4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+304c9bac0a9f40cdf02589847ad1a910,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+de9f98b89e658ac1dbe0ade3dd2adec7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4cf7c9a33706b450c7a42c3fa4455413,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+388a2dea7b45f58bf65362791a2ac806,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+347db9183704de81f0d2fe05391ce0a4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+29add949134f3ff27ea50f66dcfa9ea1,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+40019d7ba6d7907cc933717467bc429a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1d62126261ca05061a649c9ad376b31f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cf096e66e24e5db6073b1c0f10e30596,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+63d82b9040dd229f031f53bcc7ab87a1,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+09f351918996d907b6803c5c49cc0217,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+563dbe17594cf0a0f6247e9cfdbeab82,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b0f0889e69b53b93ef54c809f59b98d1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ff9348ca70121a963be5cbba570f0671,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+4e81065e960ee1f40e4215b6c5735732,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b4fe2335e7b0b7fcd3b4fd2c4050e67d,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+8999c9a1f52e79b299b3521dd99aba85,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+499d1fffea9116afa5342c4180b49e66,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ad7262fcb0a53286efa6385c271432c7,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5e2d171a198a533502d975da9b0f7e79,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5c41e467e5a29dfa41a34de1d4bb251b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+f8bdb297187d43b3416937e311c8786e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3b0f4fdcbd9dd9d07c356d0e79a9ac76,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+6be424c03de209800f8b10e52c90461e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6a7be4c3fb9517e996767c187edf002f,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0b93332f13f47601d71b63ebc8653d91,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+656aacf30b41e1131cc8bfe8e43f1056,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3927973ae527dfa5fe6d442b4960ced3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5d74a327f25b70056bce2e02dea54df0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b54a11557bd4b56ae5870e9f6271c3da,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+dc502be473b548f8424b1bcc36dfc5a9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a36b0a7a24dfdc512ea928147ed8e21e,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+ae39a81ea00042c1e2ed95a76a01da72,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6333ca382c0af43ddd13627e53d730b6,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ab30d6b8aecb985ae29d88550a296643,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+22a53ce6ea681798e8b4a2174210ceb3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2a48fd21a916a4387a8b027dc42934b5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+067fdf48a3bbf9318e386aaf5d315be7,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+9259f3d45f869783abb974fd67ed0e83,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+76ba32ba000b064ec9a25d229e78a9bb,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+f3d71f8bff318398848e8979e8388a0f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0e4f6183770e67b44e03b6391e4dae10,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+95f4d099ad45980911b48eb3fa760fae,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f1b8ecd47859019d395c313eb1ccfcb4,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+9c3205ac03ccb7b59ce848829343df08,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+0a6a635ed1449eb8b9fa623ccb37d059,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5ea7dd32d7ad94a0cd7e047268a0c068,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+92e3d8d804ce373912434d787670c3d1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+87ff6d2d2ae7d1c9b6dff9d78152acaf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0d22d18b034b344bbb5f065afffd8ebd,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+16e440010f8fbaed3cff1917bd6764d3,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c22962a79b736092093ca2bb07c0f884,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d68f43cdaf282202601b6a0d4dd927f2,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+7b48b68304b8d8b38c8c0b0e60c84338,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ee405430dffdb5ebf2fac5a59306449c,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+e6ac8da3426bab091bc2c12c23fa11db,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e2908b67eca7b3985713d5f6995085f8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a0aa0b17f75926ac412c5d8d21959330,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+25940e73068af6d29b11c6c75fb854ac,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b01c45f8edc6a9295d9973a0b1a36def,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+e39268c238a3106b9139087eaf88a098,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+9c7e1a4115d2a8fd99828170b52108d2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+70aed5edde3f97919e312ffe07e9fa7d,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+76be5b0083d5aace566720db339e2bde,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4c055a35dea5fe6c332126adb70e05c1,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+25592e84ea15481ded9ef6bf73000f92,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+0084d97a89abbb3ef63d15bccdf9a0fc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f5dfb08d9dea650fce111a1415005f78,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+87213985b91c03cc8a3a514592d192d3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8a7a1bf8c821803e9c8548ac13de3dc8,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+6f3df39afe10fcf5d39f4ad83fec798e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+08eea00ec8c626718143ffc1d1448452,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+278e05470775b00a9fb781d8d70f4177,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+247ec7fab210d70ea33da0f54092e413,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c01eae5572522fa6939f07691b5073a1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d642e7954f13dedd7a5408327a20b340,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0e5d2d35ccbb60477a5c0a455d0d49e3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7d2c980de1626a5c5e90541c1f965b79,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+6448914d4dca27ce8782cd252e936ee7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ffae1c6c9f47820dbf3d84c0145b172c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+51c2f426486a8ab8eb3dad1e76b6bc2a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+32b126b2fa78a4ed8deb0b3c6b06447a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c438a8539b7b6b2b1f0110ae0fdb3822,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+77d0742e5a096f3c7337a407bac4b5a9,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+5b0a4b5042b048ae8491dc940c4b7bbd,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+407af28c48cf6ea330252dbf50c8be2f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+55617289dda0586bdb0b77e9a9b3e7c8,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+7a235bc9c1f2857cbb85fd1121a4a883,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+b7ff5523d2117524606f647733f654b9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6d31d5cb390dcf16900219d1382eaa5d,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+e7e123477b11fac8911191c1e1104573,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+403a51c666f954a8fa4be094116c2c52,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+599517d15e94c7129a61ba2b1dee72a0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6e254e100629159d90f93429eaaaee08,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+12c46dfb86f71a058cd2a930b4ea7f81,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6d2294ffb5a1ad69dbf1fc88b909b1a5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+943b885b8d930db223987b6e264a7dfe,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0f2727e0c4d55eb862a3562a25951f4c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+92d913cb6b05774e26ce9f0995775005,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e29f7e63e262b9e0941c10e2899ccc91,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+884ca921c10a16131d3954916622d99b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3e68878f86d9f1dd86374543fe87cb74,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e02dbb0a3779820e566dfb2b0a0fc757,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+49cd64294fecdf155c2c630c8a12d7cf,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+485caf606ce7c590543c5afb7f657e03,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+165e3f869fbde5a050039f11a4ad5f4a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1f7d79b74b0ecf9cf6a1ebd79d2b0ee6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1116027778039e014b64f485f3497125,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2efc701b18dd72c8dc141b908c77dfbc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+87f06219b7433ae237efeaa4fe095a2c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1dde111f6b393702ea7130ed1ef86b06,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+48a9428f1dcd59c068d96a58e3bafc17,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+343a8985f2549b407cdd6c1397c80de0,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+274c7dfb3809d425c8efcef352b95a39,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+91791d241620e4f6eba83357106764ef,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a87ba22e7e4f679b88bf47fe7f930a82,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8494e7953df1bd9f877d51627b38443b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9c77fa0dcb58d59cc1b160692f01ca29,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+69cbce9b4b4e77173766c5e30bb69d15,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f7e293fa126d3cdab7b0c58e30ff9ad2,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+3167223bb1d0295d1e8ceb9c60c4101d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e7b2e177c3cec0d3325f93f49156ceda,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f77e9eeebe672f046372dc19c6276202,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+b5d94564cc2aeb1adf62d0bf0ee5143e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+02d0363e5886aaacb41b445dfba580c9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+81baa06c10d96467ad369345ddd40873,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+81b4701d0a00af3af14c0c70f1c6c553,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+992b686a49b63f337bf1cb65942f5a28,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+835eee967c88419a6e188683e8680d02,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eec77ff35703f6b2c17d9bc62403c54c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ad20657c2d33091cfe69d30d90d5a892,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+1a3268a2f8a57dd4dbfabb0532d74de3,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+9304490c499d5b274370d108031f2057,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+2f7d9deca54009d03488f447f89b8e78,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8d0f255c47708e588182685e8fc874c7,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+692164ff561381c06d12e571352b58f7,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0c960b2a6927f89ac6399ae5f766a619,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+055a7ca87ff79abd95cdebdada524839,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0eaeef2ca29a05bb67d9212d440a1179,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+7fd0c8859f85bdbec05a491b2ada33b9,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+13b67d2e075ce5793a1fe08eeaa05163,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4504ad30a006d85683cc282f70bd0d9a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f688cf7d1f37603dd76caafcc23b4cfd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7200b346d6c938aaacf05ef488301603,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9c24065452bb03a700d3786561776cad,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+31873dac5f23a8cbdce7f898d551c235,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+a8ec31ed5c812514537166ad14b7bc3a,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+4a596d0dfca050008984e0abc1bc2863,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+629248f0ebeb260a0f4f295310d7c081,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6a9f7cd77e2c311040201011bcbebd95,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+b60e86f3cccb2f9258d9eefad0aeb016,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e6b606c93906903be2baea0fa9459591,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+6578f4a052d6216e9a17946a6d77cb57,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0244b137722917b3f056fe51edae144f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d140d5f469623964ef3e5cfbaf018e91,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+19ca226e9a7c40d7c228c6187f266104,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+51cc52911f97d2cdd700c33acf3bca64,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+616df151c42d6aee129ab831b0187e7d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+65aa5b9a11f1653e2023a3e1f41c2768,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+57a4f849f7c11954a3bdd0af41a9181f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8b061a3f65319b13a813adf43dca687c,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+4076f404e042f232e027e3a974c6c086,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+20557527b93d2c8dd3181c2abe1823e1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+da284d883eb60c1d9a0572984a10e53c,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+4c039f0740c2577f48ff8b1663bb7f4b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6b6407e186db9f84d6beac4a9d2d8398,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1b521f0543b3a3f6f964ae9587b00291,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+bb6dcac305c7c2dc20cbbef2ee0b5285,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eeb771193ba0ba4d37dbfc87ce30f597,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b606e3c79ac68ba18802c166c7394180,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+59fa17995e9308f7e44bc170527db6a0,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+36b7f3e2e955516f1640bcaf2025aa18,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d02d07fcc22f371e82083b0205a913c1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c0e42f3c0279edf92b744009044563a8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ffc2de33e5edadb92860eb7e483a27ac,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b2e69fae008e9c0356f66dade34f1c70,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+daa810cd427e70d043461cf49cc4f404,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+f7bb0710a01f3ba79c07c20f8c02c3ed,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2b6750eb9ceb2f19246a8e2730c97e8f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+45ae891b3af0e140540f4c9f66161be8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+51ebc60ecdda67fb2df0985c7c69e939,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+7380c0f0b43adb383b492e726f2c66b2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a8f8db236a86cc9cef0b9aeccdd09285,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+df8b5bb2968719a2de5aa3fe3a119953,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+ec208385b467c91f86a87f160f4b86d8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ef5109075cb03e8272dee29500ce54d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f7993ed3d5b47d46ee358515669d4a62,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9d812d0766c9c7af6a67da050c64a959,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+09132c981ab6faf373e3d74e26ba1be1,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+506f5b089187fce1dda6390760d7a293,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+09d3d9f47b821dcdcea917fb39e47f7b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+95ff54eec9e6e516367b62aa3b37a5fa,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+70c43dd51ff322629a0ec7cb7a0d03bf,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+4a57d32963d34345a1032cf662a21675,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2712a2b9dddbb37bc74986f342deb7ac,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+283c57ba64d6a1c453740159d379ef61,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3ecd013407a530fe9dc00015861f7ca6,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+792c9da294ee805e7f34e601d9809b1d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+739ec207d8c8d377c786f41148ee3fbe,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0f180963a3264a70a953d6ab6e42c888,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+2c459f62f272f571303b980d974ae1f5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c07ba5a222bcc1d63cbcf98b1d39d129,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9c8ec81ecbffe77c9c48144df26a1f3b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+feafb37267f273a36cfab27ad74e5d97,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+9f214368ff5786024e14e7d0768e08bb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c20499437bae16787e3ab915eb603584,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+24fed5219d95e52660191f0448dc7927,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+22d2c29875fd6be0c61eb53952145a95,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+826960d055a7507ac61f6992fa98ceb8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+606c51611242f89699e7fb399e2077a1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3a7c6351a9051a804d06dc42444beba6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+46f43e306df2e96c1a43ddf45ef42906,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ec9d99294063e0c06c8c3c052ad3410c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c03e182b2acf1eaf099c372bf04158b4,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+8553cef6625318ada9b5250a40857e6e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+26d35078e0cf38f6e5b4fff29febb108,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+33a88d0ef1a2f8afcc50b2c7a1a4ba36,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2996bab54e9a69569b601ef3d5e601c9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+c905776e0d318135b6822d9231ec969a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0bfc28bf1636f8b7677e2c7ec892bffa,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2f43856bd9d662a0e38e38275ea3ff6e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f9b1ab736f2685c3eabd98dfeec78e8e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+800ca3a7bf5f92a1f22ed6b710c1d8c8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+29d713770b8405a063acecc1d12370ff,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+745de41e6653e1951db73bf5d1223e90,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d08a25b4275f000ff1dd43a584237956,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0ece06e57f39e7723ee0e870a8bb1982,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+94a03e1946e8484294f9a74dfbeeeaaa,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b34caee914c751f0f1c761aac9f37a08,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+8a3f35e47547ae14b9acd70bd49c8834,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+92358c3b2ce0885af45c20fc3da93fca,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1ff8811684faedf271359cbac57b3fc7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+88b02c3c9edac4feac5ddd8864fcc2ab,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f7cf0abbac6e0c5e053c51e3c97fdae7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8e3ef2c1e4dc239266c62e6378e2952d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f3b0a9a85010812d3e99544cfa0b8d30,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4e9bf1f2881cbe5223d90b7a5c1da8a6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9d68a0c351097b285590eeff1347e5d5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+480adecc159ffcd8922b217d37adc62a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9ad0f43360b9bd5922945edc42019036,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+63247d160edcb67d974c0deda5e60626,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e176f822890a963fc1feb06c31ef4f79,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eefa3042f55b1800a8bdf1869ef403c5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c6c36306d266891c40f78e6e86378747,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+d35485236d0e0dcc8cd283afa8b4d221,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d8b5bf2a249ad09ccaf845d3affd42e4,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+e732854d3f5da72d302018d377568dad,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+022277395a01005ddd99a5edab1db46a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+327f11a6e453436e21d9afa87c803bc0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f705048ebec4d5c0512f0b43c79b8aa2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3a8721fb8484aa7f0769394b89231d95,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+df9bd2b150aaeb5283aeea5d712d601e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d75145f17c11971567c50546a75482ca,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+19faab0c2bfdbbce1566ef0d46266704,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eceafc39d64db534f94805036d0d71c9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8810f6a5d5397d29050afceaaf2343d7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a7976cfd566cd67c89b0c2ce0478f834,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bf50a7d1bf3d6a39d5b097d500b29269,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+11ff16a78fb8d9c0d6831975b7720be5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e99ce2080e005a8f0950f454657df5dc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cea2886a3914bbe9212b74977bff0e81,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f1b34751ce9406dd1dce1bb8982de6f4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3bc61532a85d382d3a9cdf1671d39cac,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4e4f15b6048a43909c87d17894e150d0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6fb7fbae8a09adef8850ec338edcd8d9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+30762313c775aa86363c90c55c3190e1,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+594a0d8a66ae91fdc481a051ef647ffd,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+dc8fffe71e4c775503990d0a06b96157,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+0e5b50deafd6d168d1dca2a3521f4b51,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1a5661cad8855c11991c3307314111f2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+864123d971c8ad13d3861ab401b2b1fd,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+57cfb3756e1f59ba4309035a0eedcd28,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+8c2411a46dcddb7201ea022bb306d0c2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7058934a2e53d248fa72deb7b6a9d083,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c3d689ec6eb5b3b0fd641dacd2da76db,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1c24cab41aa97be7168e05e6f80643ba,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fa3e12067cfbcf329e2b86c846127dff,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c2fb244ee24e0da722abc7a995ef71ff,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a76c11b355a6e3afd18101bcc9ad23ae,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+558a6712cabe9442650c0f95ccfdab8d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f99122389aafb4e5e664632811b082c3,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+b2fa72c953aa0d317e7f7dc8153ce5c5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ad6fe54cada71c186e5cf577b84e9d81,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+1db386761a0c58ab2fd36385f3b03366,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+87d00edc444ac5418556c0d23088006d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+571e04964741d255b4005ef39642ef09,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f360fc445a1847cc80d390358c27d332,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f345db35b2fecb4ed255a6494f62dec1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0d1c621294257ef34b0f9ecde3e8a76c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2206e648f7e6619298f2df7a030b0760,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d2ab071ec7a5faa6f3fb0918cef659e6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+adb94b08a22d688136861e52090695dd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a2663f9bc9f106573e0ec34f32c9ef11,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+ae3b652b8b527bd7534b9fe22cfc8516,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+6af03c510d47ca47592ace06d906046f,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+a1f8709ca2ad597c8caad25fe67d639b,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+4e55a1d72abe6892061880df5ff9bba0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a3f1ce98e897b8adbffd61eed38c39db,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8e6a9e1d0d5d460cf37f662202c68946,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3295b35eeeba6baa5578a8191d3fdd6a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0168b29ef233a0d360255d03311aa426,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+42bf54ad8080d0190ccc001f03f53017,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+93c876a86a4f92c9fa6de1e4e04b561e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+33f6571c6cef633c13a24abae814952d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+df4bc8d266df0e6a68da2e110f67941c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+77d8e8f6040a09c4cb827bacc628987c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+17094fc510a5c4aae66004ea4117e66a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e5b8f0f5c7cd7f69291382f6418b253f,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+32801fec9f00fe5d6173d1d6405dd461,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d8af126a923a35df8bb3a8bd9c28d060,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8ede3ea81ef5064b1287c28d767da99d,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+72d29076749b7d92008bf9eca5ccf036,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+72cb7e40a4f6896ff54687c4c0388f09,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+77df49c68b1f217e123fe74d69a6e60e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+52be0f02b19ef8424fe467f81b75e993,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9c3e39aaba4e145b4726dc3c936696a9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6c18e6388063bf9308eb662c37060ce4,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+74ab3e0dc38880057f7d9ab8496c2ca1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b87935dcbd3ebe9873cb5ad2f3afc292,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+d854c6489cdc4ac1b52e5102203dbaa9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c2f62c68dfec79b1d92661fa78522cd8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2e1ecb9ab06cfffaf38021d933659c71,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d37b09d44d5ddd111926799c826d86cb,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+db1aa9eb66b7f6933d63b2005d9c4964,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b79b38ae46e5347f76dff4401941914a,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+61662f77b44d5e0a46f30ab5c0f67acf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a7a3a1d22efd1af11fb04427fb4a199b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+33e29983e466e3b612995eb455b81ad0,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+dfa2af73fdecd548b79665a5505a0c2a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c6dc7526bef49413f2514b61b8fcfb89,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9692550a8e9488352ae90d2f14a13515,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c123636ef28277be8e47d1201cf4d45a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3cc398c7b9fc7d0c068be681d99ccea7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cff785f6364893c0d9b7b83143395617,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+8cdc763b654bd2bf31da369e39b1f224,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+183da2a95d8b7281873f3b4723749b2b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+371c9318ef82b0d8ea9cc841d1f87a36,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+15bbb31e3e2d02deb686156a6377441b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d08d92abade22c91815016888e44f921,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b0dafe89e95e53b910e2da8690c5d9ed,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f5b1963c3f6e794ef9a90c338347592c,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b438d8631c748de68738af5d8fa76ec6,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+53f5923cff12d409b4a21b48782f03cc,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b6340b3a8a0498c88c0981a0e2e41bd7,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+11eaa8b8d9ab665249b8594340e6012e,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5ba12bee4310a88518f7224585a242e4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e471ee45e50a4f1f596adf4935f38fea,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+49c7762eeede11c38955848c6eee407e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+24272f00ca9eb03f4d4a78f8e183721f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7313efa841f4a9cf711cfcdfc7917e8b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+33cced492996b103a78f67405dc7b55c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ac9e58ff82a6876c642550b57ad98538,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+adf9911902725cac5f85690348dd53d8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+27ad89f5140d35edc86f441c0776a901,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2febf650f6a218457dd4c9712511fb45,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+92ac07136f6492e081357dad5b1bb751,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a98d2254574cc2a7ce1b94d8318b5046,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+7b0b86d036257ed243a981c0b79aae36,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c8e78477284b25a850f2478e4071c6a8,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+1adfdae848e7b41b287873460700bb0a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+78244cd5578576e2e1ccc2daa955fd73,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6b2a4ff7aab5e65b35e69da1a7daa221,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a561a8dd9b8bb02c78c91441c001f6af,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+0ece47f915f0118b78a79da120f35922,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fea289aef63920d8589b90935e1cf994,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+693c5324c715bf5fcf1265ddc3762134,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+be7d8aca1f819259e98957636742a102,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+14911d2f3e64092ac5427f73c184bfab,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c8fe5852230c957731f6750acf7413d9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2c105f9ffefe6045914a7fd35999efa8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+dd37cbdbec293f570f814bfadd60b1a4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+bfc471cf1382fccce111eb0ed072a75f,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+6cf34be7a3c1fb096c6b8bd1867a96c9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5d6f7bee8ca7eb98191a53993f1f6db3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+31b05be1a71595588549e3b2e67501db,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7eaf63c99038d6cf9013d42bbac9488c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ec3c2c5a0059211a0b20f4f92f18974a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+42bd6493b53a0965b94dc3075a5a48bd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c2600a4be786661e8e280aeb12816504,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9a1bac7a9191a3795e03cbaeb9000138,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+71422943f202eafd50f61f1f051a14c1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+64c63659baab0d7ac62f618fc2e42da0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7d134ac81da5a60724ffc82a11ffafbe,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+10a715f38037f1ad35d46b5180b250fc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+657cdadc276d2932bd79e3e329b1f328,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7e02ff7e848ca266d81fa762216b9372,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+648224a8277ed14e6444a207aa0b58b5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+592f423851b998944b10b1980c6fd217,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+cacb7f87b95fd7696ab1ea61642e140b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+84845c385af1785a7027329831a7f712,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7844e74c28f7769a2b5fbcd5947cff38,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+7ff275009e0eea02e9e5c22554ce5e66,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4531fd2c5c456bad1fcee323cce10b92,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+68487d0521a1e3ca057e467edd722832,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+0c305a1a5a7a7456e17e39728ed978fb,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b4667bef4f417920b35cf0d34c4ed994,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0bf36011f2b0069d501c5a462b94299f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8b96e6c3dee2ab599a5c61dda41671fc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+944d932c996d0c76bb7e7eb9ff0d3433,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4230ea3fd8424d962ed15d6daf09d6cc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c1fd47ea87cbef2a52fb1058dc4ab8e7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9047b3936ca958a14fe2be2ac7219e35,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+60ef6f22979171f110fe52efa1d634d2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+48f02c4298de584ceb41cde335f087f5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+25305205eb5a709067dd594a1255e986,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+b98c1e7e7d4b993686d2d7d147a49abe,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+855fdde826c8ef5d21b4676732db7edc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4a0f82047c8a4b44232c73807df2b44f,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+95cff12f695e4410b4b83c90009822ee,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4e19ffada0357b508f5c52b4077910b6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e3fbd232106a3f937528d7a9bcfb3aaf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ffa66d8846b49c5e797534ab5531293,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+ebaaa4ce2f78f3319586b4b1a1de7263,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cc2433e805312161d68f8216263a31fb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+04d0b8049a5410a78483b3b34a792ab7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f5c240e9fc47c1f0f3394466929a2535,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+df3f4968be43845b06b67c98a23169a9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b6422a60adb5577c18f77f19b632e843,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+be11c311913d0e341ba1cb5589f53409,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a64a40d71cef7c451afe927b7d222825,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+f72a57600dac935ab42cf0bc1e1264a2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6ea22b9566161ff2d288e07304a139ee,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+48174146cc1e8e886ad0b8c3e6594115,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+dcea8bc3161d32cfd7d9e5e5e42dea56,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+0557185d6f8e7220a154f79a90af49f5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+52c717b98678fb8ba4018f83494b70ba,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+f8f000c10897d5048db807e8860ba170,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+4692ccf7abb6b51503984c30efa25c88,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a8444e05c39070b8dc533c0b68084112,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e8d8fbc41e38e012a21f573b1016d7a2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7889da3af8884d8d4b63cf6bcc8a3abd,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c8c165a54f1c334ceeeb3728ea46d521,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a10eae51e1e25dbabbe9b05ddaa00bd9,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+223f5bd47e7e9aba772a15610815bae5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a3c2c90b84a550fab50d421795d31cd9,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c6125175471c62acc4802a4c60e53d56,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+904135ee0c58b997cfdab173000805fb,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+b4dc0e84dee16511bfbb0de5bb3ef76f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+08d9a91b293052f53b33cc34a4e308ce,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+12f332138933364a5475a67abaed053a,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+04e6743c513668329e98fb01a193e568,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+8f7b61e2e241fb4989d8b604ee4a7cc3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5b9f83e91104bbdcbdee5bc66cc32db3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ab8f8292a91f3b4e3cd176b4b4062a68,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+05e74e644fbd41bea5d485a5a590c8e5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+947ce6295ea26ec7ec849ff23bbcf708,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8147f5267e8cc4b894663f86a6479759,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+94ea0245b89139348e4636d85d496ec1,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+2d87a620c40f1632085ae090d987488a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+76fa4900cb5defd00a24358a000190be,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+868e02374b62b56f3eca9ffc50807181,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+495b956bf76ccc9b4c041a7fa2b0de17,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0e54e2d29afadebb8f959a41904fa31a,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+852c3a43854d41501dcd731170f4f6bf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+31ab13ab3ec35570b9b033af2bb73b81,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d74028d54a105916c4a36ce9d0858e60,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+31a3df4215ee486d96e8d54c98f6892c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a889295d3155acdd1ad0a3fc4254ce68,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8c6ad85fd093d39595ceee985c330d7b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f8a4e332dd8e82b4be452191d643c9ca,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+ed092650a6e4f9685f1dced5798690ad,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+277bee294ae97ebebcd82823bc486c1d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+afc347cf60a442e15ade40ad3e7be0d5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c4abc88ca7db2fdba8c7ae41fef457bb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e0ad22df3a4ee61d9594bc97126572bd,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+098012dff63b7223e64c51090a09b00e,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+220625d8f3ac6788ed9530fcbd6c6093,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+815ea34fe5fc892ca546fbf1d149ee31,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8be2d4c5e006c192a42ca4cd6bba8100,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b364271d3989cca51783098c2caf782d,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+d3a0e05a4fe07a4323a61225b0699954,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ebd24889940f6a0615ab6da36117ec83,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+d9f76619883f0b1eca85d8a82aa60f52,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+2bc85cbcb6cd51f9acb4bce68024d6d1,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+20bf680d1aa4b453ba2382c9552ca03f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2f1975ef240cab888d88b88e32ee1c71,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+e45f6c0fb05056cf406118bc775d0622,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+ecf910acd5078fd827fbcfa26ef73b8b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c201e641771c3ff18ab777ef14f5d1b1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b04beeb26ab0f87db524bd28ac09926b,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+533a06b396bf1eba7e42759a1f4b6a35,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+0d82b963a410524f1f9047e2fe5ae578,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+b42060fe5beedc16129e3d06fa8c7af0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0d6c62cdcc96a9e75b3d19ab12adc802,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4fc104b323cb801f7239458efc8d6c68,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+895ca3be4fe89ab7f902cef772394694,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9c5bf021ab40f4e275f78bed86c22200,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f0360c44cec1ca629771726d4700b709,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+94da42707ceda053110b3560474468b6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f844586aa97e2d34517eb8a7fa6ddb70,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+40f9637181096c18df57b0bcdd7b7445,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+47401a093f65184ced414ca456886c74,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+4b339a2e59dfc9d14ccd73b50ebc8c0a,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+01f570d1c09d7cc3fa58b553fcb90faa,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+d802d4df0194f768a23f8981160fa508,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+590a5b666d7f5c67cdb4d10e78340832,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a28f5ac9426bf0d148860dc44331bcbd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+afc8bc3e1b75cdaefe85ea690c727241,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+7efde691e48b6dd0fc260f9ed5a107e6,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+2b1cc8751247bf8e0a5cbd8f5f19b2cd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7ed3fa04f7a25d9fff23431567704e84,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+8e231c85f67daad1f6ef80b70ddcf1d9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f561848e3722a951ee2352f0bfc178b3,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f86cb1a46b377119acf9a792dac9f104,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+4877cda53903d17d0c5ad6f3cf7c09d1,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+32da5dd2c3c43fb506cd90a6cd27f282,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fe0567e75dfe348ecb7910c4300bdcc8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ac46ee1fb361ad6ac4870b7a7a10aae9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ad440af279117c5bc36c4b45dea4e0df,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b85a6221be9a863e63f334e0fb977d5c,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+24ed25b8706612dd4e5981d473a539de,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+202dfb307d23ce45cf57ec9d732d6571,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cb0d03427505842872af0afe3c102ab7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+90ccb9da36006306b936e6ef59244ce6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+12d97326ae891b8a4ddd830021beebe5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8de397fcce1bf5324fea1701aaf1e95d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8497723686137e62c82f468885bad412,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+1e7fced69c23a54e71e8c09414ee029b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+693f7e4f6f468fc0a5bd5cf7ab2cc892,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ca417f323cbbf3848c4b7edda6f5808c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+de2658960fee07aa229da30837727488,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e9ecf01d91e81b3f8497b29b4ee2b1e0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+4cfc0b5c7eb1cc9774b949cc3d73c6ce,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+fa33dec402f00a1860e590c669c35a6b,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+748d53104d25d8aca27c1a81b027dfbf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+f9f40c4e1450641962fdea7d9e8ce8d1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cb4438ebe499227271196e4370f1067e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+234a3fbe99fa1b20834d529d7969dd65,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+41227faadd6cb9b63e348bf5a95f14fd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d8dd88e5389e8bb76ad9b52caefb6f9f,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+9bd090a2e73d0359efb8caf2ee66f110,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6d3ab968b2360ade96b18208103477ac,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+26e3ed10431a3324c1448218e13979c0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+191f23c34dfeecb9de2ad4dd7f1e2d07,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+aa73ce170289eb8d9cc2322ff7ea4855,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c431e72d6e8652acdab1a9e8c2fb26ae,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+efe9b51814e1b43844a5353dcff3ccd8,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+89176f0a4f298d5fdb176f4601ed198b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+3ef70016e72af3ed7f5d6a4be8ed9635,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c312287159684a063caafc3fc87dc6e4,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+1f9bdd17d6566aab4607dc7aaf518fdf,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ff6be93a7438787570a1b0915663b9f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5a2c3039774ea86e3d562285a30da8a5,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+95dfbac8c797f9a83ae4eebd85f3b052,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a9313dba2eb0a548cf42d7b9c31acd0c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0f638db09f13c0254452a7ca599921b8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a0dbe2df80d8aefca0d2a0d14c7deda0,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+88590484f22c8801dfa4aa3bc08c6edc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+66d4d3c7b6dbe61f3264d6c2a8afb6b2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+533ce43a77005d25c3ea44ccb3a1368c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2ccc07c340c618473982c89d9ad4ba94,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+7cc99c3d2988d1c8dfd5025e3750da9b,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+1e1d22958253ed16cce1bbb3fce8ca18,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8b3885d0ae9ac09a34dd91d862b20437,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+1dc08fba00c2a31a0ca9078fb5411164,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+17379cecea11cadb722372333e7b3264,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+50b3a618363cd5d70f95d34bcc473d07,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+53feea472e4d6b9c7edc7bffae38d2f0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c840c37013abdb0d98465f811b304989,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+5cba6ff4b2d4118dae8534fe6fa6f1b6,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+de1bfc01a1e86a29c77471e99e26187d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2b6ee4c18316b57318726b46b296ec1d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8c72d9823fc27dd0a6590f303dbac9bb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5f133b7e37e76b1808c25164f67f1ffe,Negative,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Negative""
+}"
+9e15961b0328c535fe923fc80c19cfa2,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+fedda51a7ab0b72a5d6c258c4b65a67c,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+9fa196e7d6457351524643b9bdc7a694,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fbe7169d8c2c0c63132365110b2223b0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+25314b26273ac24723f18d51fb291515,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+d497950e8765645c28462eea9d9b0e5c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6fc10c8fb8a68e4d76785fd3aef0e620,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0f9bbfcc97937afcf870eb18b11cc647,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+cd144d19c9ec42478299c6032a7d42cc,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+581e61205a05de3f6a9e1e0eb512a39f,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+9a40aff23dc818f8ebe9c566f62caa80,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+c5725448f246d541a9c870e1266d91e6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+32606fe1debfd5fd77bfebea5857e44b,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+af73628dbc0d3aabbf6d62dc9eb38ef4,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fb580c64e972fa9d07f4d2bd363c7554,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+48d099f7fc55d42d12625db4e1abc89b,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+e9b47c43b03483bb630a23abef3d3510,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d5de82124ded85335db2600c6ea9b8e8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+45a3e14858ade19561bb85739926fc01,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+810ff3df34fd43111bda2f4e4abf2c1f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7fd84cb7d26ca0d2628f21e71ca8c896,Positive,gemini-3.5-flash-lite,"{""sentiment"": ""Positive""}"
+4c50ce8b360caf550aed3b17b551e48c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d98ce267116a27e472ecedd03fd2ef20,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+0e7f13db8d792770c28d60e8579aa61c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9d413d205c77e81171389975119edbb1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8d740eaf8a61fe25377aa3edb9ff5369,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+88a6808264554d095316a036ae9b89da,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+67b0ea793e818dc72dd80ae0c9ec86c6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+5c7caf4f501970d3c57f8aaa9dfd8fd2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+53c06101967d77b858413c327eec2651,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+43a94d37700a9305f85051ff19f072ba,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+33713e32392aeab4fb6d4ad5e3efa065,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+e4460af0a4fc946dc2eb23012b78277f,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+adf1686e69920f3a6586fd3b8ce8d06d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c8f581f322bdaf60cd1834b17e17d33d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c6a106d4ef317979118da544420098f9,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9fd2e2b08e6fb5e3ee34ff0544f4a943,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+56e995d20a95ea5cb7852afa11ba3d00,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9227d8e957e2d508b22726e38f84fb49,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3ab1f3bbe69827e197b41af013dd3855,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b83f6ea8693b5718e0a1df5faa449d9b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a9510d817142d54d2a74cb05833ba4e6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a22794ce7717b429994889a5cf7a993b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d36cc3c85183dd7790394bddcbd0093a,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+ce911fbf7669807b00c02ed0c4569ab2,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6e573b40ae1929586fbf7d024c413b2e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+eeb74672a85dd42a88df1c42a67a7802,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+63cb66fc82b70466fe9a519d186bd700,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+2781dc40f00c2df663ef4685a6ff9aea,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+219000c8d554ea4823b6e31b1b0c65a8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8c4ea01e0fa2da37c1e3a56a859cf6cb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d452a67b33bf6fc3b18dbaaf5663db5d,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+518cf96e5344038d791088e3e004514d,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+3c5d047159f2b596645f56dc8911abda,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+13a968edac6a7fa6a4977a9425270910,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+d2efc2ddeb5ff4a510e817dbf6011414,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+c06307470e946630666207b45d414fe1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+198fd3a63b6703a074a292065e492fd4,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+9f32a06ac6471c450bda3bc9254f76e6,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+8b0fcf1b3289eaef0fa29d104f313d69,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+63a44b1c3281c4e7d172b9483c5942bb,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+a5bf3e402b1822142ea2ffb05fc48e8b,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+40e2c852a5b68c49a269a9ed91496dd6,Negative,gemini-3.5-flash-lite,"{""sentiment"": ""Negative""}"
+ca56d5c1c789a238a675375681e8b5c8,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+35fbe96e9a1454fcd764a344f96e313e,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+14dd7b2d1a1361bf32e64e4eb1216827,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+7ee9cbacbc324a6879e049dd1a216d27,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+abdcf4d5e81543b54b4503e25c81df99,Neutral,gemini-3.5-flash-lite,"{""sentiment"": ""Neutral""}"
+b6a1cbca8400ac8b625a6a5ee0ba0653,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+41e14d9bd4b3e3ae14e6084fb0b9bfed,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+be4fbad32398ec9940dfe75afb83832c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+ce489dab3f9cd9dde200847f5871ad59,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+0fdff7c88010e17cd5aa36ebe90de4dd,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+fc3a519a7f0c11cbd3eea734cb489d92,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+dfa646467051a904eb7366b3526ef189,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+6e8099cfe07ee901f60c4683da1c1ab1,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+9e2b901110136b12f1d5bd27246d0886,Positive,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Positive""
+}"
+761cf875594a1b22b9538af4ef864bf7,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+159938b1a619e2cdfc5807492408bff0,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
+b1b5d4e7c5586549371efa5fce80956c,Neutral,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""Neutral""
+}"
