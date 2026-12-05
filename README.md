@@ -57,6 +57,24 @@ run `python -m scripts.collect_articles -o <output_file>`
     - Agreed double-annotation labels are kept; disagreements are replaced by `topic_final` and `sentiment_final` from `disagreements_adjudicated.csv`, matched by `id`.
     - Output: `output/final_annotation_csv/final_annotations.csv` with 1,000 articles and columns `id`, `title`, `description`, `topic`, `sentiment`.
 
+## Annotation Disagreement Figures
+
+Run `python scripts/disagreement_plot.py` after the double-annotation agreement
+script. Two standalone heatmaps use the original paired labels in
+`merged_annotations.csv`:
+
+- `figure_1_topic_disagreements`: Topic annotation disagreements.
+- `figure_2_sentiment_disagreements`: Sentiment annotation disagreements.
+
+Off-diagonal cells show disagreement counts; gray diagonal cells indicate
+agreement. Both heatmaps share the same count scale. Topic labels are T1–T6
+from Codebook v2. Put the disagreement totals (23/150 topic, 12/150 sentiment)
+and diagonal explanation in the report captions, not inside the images.
+
+The vector PDFs and 300-dpi PNG previews are saved in `output/disagreement_plot/`.
+Use `--input FILE` and `--output DIR` to change the input file and output folder.
+Plotting functions live in `src/disagreement_plot.py`.
+
 ## Comparative Analysis
 - Run `python scripts/comparative_analysis.py` after `finalize_annotations.py` to compare topic and sentiment distributions across outlets and over time.
 - Joins `final_annotations.csv` to `data/final_news.csv` by `id` and compares four groupings:
@@ -70,6 +88,48 @@ run `python -m scripts.collect_articles -o <output_file>`
     - Month: shuffled within outlet, so the outlet is held constant.
     - Country and political bias: each outlet belongs to one group, so whole outlets are shuffled between groups.
 - Results are printed and saved to `output/comparative_analysis/`, with all tests in `permutation_tests.csv`. Use `--output DIR` to choose another folder.
+
+## Analysis Figures
+
+Run `python scripts/analysis_plot.py` (or `python -m scripts.analysis_plot`) after
+comparative analysis. Four separate main report charts are saved as 300-dpi PNG
+and vector PDF files in `output/analysis_plot/`:
+
+- `figure_2a_topic_by_outlet`: outlet-by-topic heatmap with within-outlet percentages.
+- `figure_2b_sentiment_by_outlet`: horizontal sentiment composition bars.
+- `figure_3a_topic_by_month`: six topic trend lines.
+- `figure_3b_sentiment_by_month`: three sentiment trend lines.
+
+All figures are designed at their final single-column width of **3.3 inches**,
+using embedded Times New Roman (with serif fallbacks) and 8–8.5 pt text. Vector
+PDF exports preserve this exact width; PNG files are previews. Shared styling,
+category colors, and abbreviated outlet names live in `src/plot_style.py`.
+Internal titles, panel letters, sample sizes, topic definitions, and explanatory
+footnotes are omitted; include necessary context in the report captions.
+
+Both outlet charts use the same eight outlets with at least 30 articles, ordered
+by article count. Topic heatmap colors span 0–40%; if a future input exceeds 40%,
+the scale expands to 0–100% rather than clipping values. All sentiment segments
+are retained, with narrow-segment percentages placed below their bars. The
+sentiment x-axis ticks are 0%, 25%, 50%, 75%, and 100%.
+
+Monthly charts show abbreviated months without sample sizes. All six topic lines
+remain visible on a 0–70% y-axis (expanding to 0–100% if needed); sentiment uses
+0–100%. Topic IDs T1–T6 follow Codebook v2. No bootstrap or permutation tests are
+rerun, and these descriptive charts do not establish pairwise significance.
+
+Use `--supplementary` to save eight point-range figures with the existing 95%
+bootstrap CIs in `output/analysis_plot/appendix/`: topic and sentiment by country,
+political bias, outlet, and month. Country means API search country, not event
+location. Country and political-bias CIs resample whole outlets; outlet and month
+CIs resample articles. Political-bias groups retain the existing 30-article cutoff.
+
+`--input DIR` and `--output DIR` change source and destination folders. Plotting
+functions live in `src/analysis_plot.py`; the script only handles CLI options.
+The figures reuse CSV shares and CIs without rerunning bootstrap or permutation
+tests. `permutation_tests.csv` stays unchanged with all eight tests; the report
+can place the four outlet/month tests in the main text and the other four in the
+appendix.
 
 ## Zero-Shot Sentiment Classifier
 
@@ -113,6 +173,20 @@ Results go to `output/llm_evaluation/`:
 - `llm_errors_for_review.csv`: misclassified articles with blank `error_category`
   and `analysis_notes` fields for manual review. Existing review notes are
   preserved when evaluation is repeated.
+
+### LLM Confusion Matrix Figure
+
+Run `python scripts/llm_evaluation_plot.py` after evaluation. It reads the existing
+`llm_confusion_matrix.csv` without API calls or changes to evaluation results.
+The 3.3-inch vector PDF and PNG preview are saved as
+`output/llm_evaluation_plot/llm_sentiment_confusion_matrix`.
+
+Rows are human labels; columns are LLM predictions. Each cell shows a count and
+its percentage within the human-label row. Colors represent row percentages on
+a 0–100% scale. The display order (Negative, Neutral, Positive), serif fonts, and
+compact layout match the other paper figures. A class with no human examples
+shows N/A rather than an undefined percentage. Use `--input FILE` and `--output
+DIR` to change paths. Plotting functions live in `src/llm_evaluation_plot.py`.
 
 ## Topic Characterization with TF-IDF
 

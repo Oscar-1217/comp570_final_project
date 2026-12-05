@@ -3,6 +3,7 @@ python-dotenv
 argparse
 pandas
 scikit-learn
+matplotlib
 openpyxl
 
 openai
