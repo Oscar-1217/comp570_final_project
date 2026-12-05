@@ -4,3 +4,6 @@ argparse
 pandas
 scikit-learn
 openpyxl
+
+openai
+scikit-learn
